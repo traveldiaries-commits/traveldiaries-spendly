@@ -6,56 +6,170 @@
 
 <section class="hero">
     <div class="hero-inner">
-        <div class="hero-badge">Personal Finance Tracker</div>
-        <h1 class="hero-title">
+        <div class="hero-badge a-fade-up" style="--d: 0s">Personal Finance Tracker</div>
+        <h1 class="hero-title a-fade-up" style="--d: 0.1s">
             Know where your<br>
-            <em>money goes</em>
+            <em class="hl">money goes</em>
         </h1>
-        <p class="hero-subtitle">
+        <p class="hero-subtitle a-fade-up" style="--d: 0.35s">
             Log expenses, understand your spending patterns,
             and take control of your financial life —
             one transaction at a time.
         </p>
-        <div class="hero-actions">
+        <div class="hero-actions a-fade-up" style="--d: 0.5s">
             <a href="{{ url_for('register') }}" class="btn-primary">Start tracking free</a>
             <a href="{{ url_for('login') }}" class="btn-ghost">Sign in</a>
         </div>
     </div>
+
     <div class="hero-visual">
-        <div class="mock-card">
-            <div class="mock-card-header">
-                <span class="mock-label">March 2026</span>
-                <span class="mock-total">₹12,450</span>
-            </div>
-            <div class="mock-bars">
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Bills</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar" style="width: 72%"></div>
+        <div class="device-stage" role="img"
+             aria-label="Illustration of the Spendly app: a phone showing total monthly spending, a category breakdown, a spending trend chart and recent transactions.">
+            <div class="device-scene" aria-hidden="true">
+
+                <svg width="0" height="0" style="position:absolute" focusable="false">
+                    <defs>
+                        <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M10 20v-5h4v5"/></symbol>
+                        <symbol id="i-fork" viewBox="0 0 24 24"><path d="M7 3v7a2 2 0 0 0 4 0V3M9 3v18M17 21V3c-2.5 1.5-3.5 4-3.5 7.5H17"/></symbol>
+                        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+                        <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16.5 6.8 11a2 2 0 0 1 1.9-1.4h6.6a2 2 0 0 1 1.9 1.4l1.8 5.5M4 16.5h16V19h-2.5v-1.5h-11V19H4zM7.5 13.5h.01M16.5 13.5h.01"/></symbol>
+                        <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7.5h14a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7.5 15.5 4.5v3M16 14h.01"/></symbol>
+                        <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2 11h10.2l2-8H6.5M9.5 20h.01M16.5 20h.01"/></symbol>
+                    </defs>
+                </svg>
+
+                <!-- Phone -->
+                <div class="phone">
+                    <div class="phone-bob">
+                        <div class="screen">
+                            <span class="screen-island"></span>
+                            <div class="s-status"><span>9:41</span><span>●●● ▮</span></div>
+                            <div class="s-month">March 2026 ⌄</div>
+
+                            <div class="s-total a-rise" style="--d: 1.5s">
+                                <span class="s-total-ico"><svg class="ic"><use href="#i-wallet"/></svg></span>
+                                <div class="s-total-main">
+                                    <div class="s-label">Total Spending</div>
+                                    <div class="s-amount">₹24,350</div>
+                                </div>
+                                <div class="s-delta">↓ 12%<small>vs Feb</small></div>
+                            </div>
+
+                            <div class="s-cats">
+                                <div class="s-cat">
+                                    <span class="s-cat-ico c-green"><svg class="ic"><use href="#i-home"/></svg></span>
+                                    <div>
+                                        <div class="s-cat-name">Bills</div>
+                                        <div class="s-cat-track"><div class="s-cat-fill c-green a-bar" style="width: 72%; --d: 1.8s"></div></div>
+                                    </div>
+                                    <span class="s-cat-amt">₹4,500</span>
+                                </div>
+                                <div class="s-cat">
+                                    <span class="s-cat-ico c-amber"><svg class="ic"><use href="#i-fork"/></svg></span>
+                                    <div>
+                                        <div class="s-cat-name">Food</div>
+                                        <div class="s-cat-track"><div class="s-cat-fill c-amber a-bar" style="width: 52%; --d: 1.95s"></div></div>
+                                    </div>
+                                    <span class="s-cat-amt">₹3,200</span>
+                                </div>
+                                <div class="s-cat">
+                                    <span class="s-cat-ico c-blue"><svg class="ic"><use href="#i-plus"/></svg></span>
+                                    <div>
+                                        <div class="s-cat-name">Health</div>
+                                        <div class="s-cat-track"><div class="s-cat-fill c-blue a-bar" style="width: 33%; --d: 2.1s"></div></div>
+                                    </div>
+                                    <span class="s-cat-amt">₹2,050</span>
+                                </div>
+                                <div class="s-cat">
+                                    <span class="s-cat-ico c-plum"><svg class="ic"><use href="#i-car"/></svg></span>
+                                    <div>
+                                        <div class="s-cat-name">Transport</div>
+                                        <div class="s-cat-track"><div class="s-cat-fill c-plum a-bar" style="width: 28%; --d: 2.25s"></div></div>
+                                    </div>
+                                    <span class="s-cat-amt">₹1,800</span>
+                                </div>
+                            </div>
+
+                            <div class="s-trend">
+                                <div class="s-head a-fade" style="--d: 2.3s"><span>Spending Trend</span><span class="s-pill">Last 3 Months ⌄</span></div>
+                                <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+                                    <defs>
+                                        <linearGradient id="trend-fill" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0" stop-color="#1a472a" stop-opacity="0.22"/>
+                                            <stop offset="1" stop-color="#1a472a" stop-opacity="0"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path class="a-fade" style="--d: 3.4s" fill="url(#trend-fill)" d="M6 40 L52 33 L100 24 L148 35 L194 50 L194 60 L6 60 Z"/>
+                                    <path class="s-trend-line a-draw" style="--d: 2.4s" pathLength="1" d="M6 40 L52 33 L100 24 L148 35 L194 50"/>
+                                    <circle class="s-trend-dot a-dot" style="--d: 2.5s" cx="6" cy="40" r="3"/>
+                                    <circle class="s-trend-dot a-dot" style="--d: 2.8s" cx="52" cy="33" r="3"/>
+                                    <circle class="s-trend-dot a-dot" style="--d: 3.1s" cx="100" cy="24" r="3"/>
+                                    <circle class="s-trend-dot a-dot" style="--d: 3.4s" cx="148" cy="35" r="3"/>
+                                    <circle class="s-trend-dot a-dot" style="--d: 3.7s" cx="194" cy="50" r="3"/>
+                                </svg>
+                                <div class="s-months"><span>Jan</span><span>Feb</span><span>Mar</span></div>
+                            </div>
+
+                            <div class="s-head a-fade" style="--d: 2.9s"><span>Recent Transactions</span><span class="s-link">See all →</span></div>
+                            <div class="s-tx">
+                                <div class="s-tx-row a-slide" style="--d: 3s">
+                                    <span class="s-tx-ico c-green"><svg class="ic"><use href="#i-cart"/></svg></span>
+                                    <div><div class="s-tx-name">Amazon</div><div class="s-tx-cat">Shopping</div></div>
+                                    <div class="s-tx-amt">-₹999<small>12 Mar</small></div>
+                                </div>
+                                <div class="s-tx-row a-slide" style="--d: 3.2s">
+                                    <span class="s-tx-ico c-amber"><svg class="ic"><use href="#i-fork"/></svg></span>
+                                    <div><div class="s-tx-name">Cafe Good Vibes</div><div class="s-tx-cat">Food</div></div>
+                                    <div class="s-tx-amt">-₹450<small>11 Mar</small></div>
+                                </div>
+                                <div class="s-tx-row a-slide" style="--d: 3.4s">
+                                    <span class="s-tx-ico c-blue"><svg class="ic"><use href="#i-plus"/></svg></span>
+                                    <div><div class="s-tx-name">Apollo Pharmacy</div><div class="s-tx-cat">Health</div></div>
+                                    <div class="s-tx-amt">-₹620<small>10 Mar</small></div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <span class="mock-amt">₹4,500</span>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Food</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-2" style="width: 52%"></div>
-                    </div>
-                    <span class="mock-amt">₹3,200</span>
+
+                <!-- Floating finance elements -->
+                <span class="fi fi-tile c-green fi-home a-float" style="--d: 1.6s"><svg class="ic"><use href="#i-home"/></svg></span>
+                <span class="fi fi-tile c-green fi-fork a-float" style="--d: 1.8s"><svg class="ic"><use href="#i-fork"/></svg></span>
+                <span class="fi fi-tile c-blue fi-plus a-float" style="--d: 2.2s"><svg class="ic"><use href="#i-plus"/></svg></span>
+                <span class="fi fi-tile c-plum fi-car a-float" style="--d: 2.4s"><svg class="ic"><use href="#i-car"/></svg></span>
+
+                <span class="fi fi-coin fi-coin-1 a-float" style="--d: 1.7s">₹</span>
+                <span class="fi fi-coin fi-coin-2 a-float" style="--d: 2.1s">₹</span>
+                <span class="fi fi-coin fi-coin-3 a-float" style="--d: 2.5s">₹</span>
+
+                <div class="fi fi-card fi-receipt a-float" style="--d: 1.9s">
+                    <span class="rc-title">EXPENSE</span>
+                    <span class="rc-lines"><span></span><span></span><span></span></span>
+                    <span class="rc-total">₹450</span>
+                    <span class="rc-code"></span>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Health</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-3" style="width: 33%"></div>
-                    </div>
-                    <span class="mock-amt">₹2,050</span>
+
+                <div class="fi fi-card fi-spark a-float" style="--d: 2.3s">
+                    <svg viewBox="0 0 100 50" preserveAspectRatio="none">
+                        <path d="M4 40 L24 28 L40 32 L58 14 L74 20 L94 6" fill="none" stroke="#1a472a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Transport</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-4" style="width: 28%"></div>
-                    </div>
-                    <span class="mock-amt">₹1,800</span>
+
+                <div class="fi fi-card fi-donut a-float" style="--d: 2s">
+                    <svg viewBox="0 0 36 36">
+                        <circle cx="18" cy="18" r="13" fill="none" stroke="#1a472a" stroke-width="7" stroke-dasharray="32 100" stroke-dashoffset="0"/>
+                        <circle cx="18" cy="18" r="13" fill="none" stroke="#c17f24" stroke-width="7" stroke-dasharray="20 100" stroke-dashoffset="-32"/>
+                        <circle cx="18" cy="18" r="13" fill="none" stroke="#8b5e83" stroke-width="7" stroke-dasharray="16 100" stroke-dashoffset="-52"/>
+                        <circle cx="18" cy="18" r="13" fill="none" stroke="#5b7fa6" stroke-width="7" stroke-dasharray="14 100" stroke-dashoffset="-68"/>
+                    </svg>
+                    <span class="donut-key">
+                        <span><i class="c-green"></i><b></b></span>
+                        <span><i class="c-amber"></i><b></b></span>
+                        <span><i class="c-plum"></i><b></b></span>
+                        <span><i class="c-blue"></i><b></b></span>
+                    </span>
                 </div>
+
             </div>
         </div>
     </div>
