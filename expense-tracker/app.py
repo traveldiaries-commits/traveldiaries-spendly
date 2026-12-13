@@ -2,6 +2,10 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
+# Shown on the legal pages. Change it here to update both documents.
+CONTACT_EMAIL = "abc@gmail.com"
+LEGAL_LAST_UPDATED = "13 December 2026"
+
 
 # ------------------------------------------------------------------ #
 # Routes                                                              #
@@ -20,6 +24,18 @@ def register():
 @app.route("/login")
 def login():
     return render_template("login.html")
+
+
+@app.route("/terms-and-conditions")
+def terms():
+    return render_template("terms.html", contact_email=CONTACT_EMAIL,
+                           last_updated=LEGAL_LAST_UPDATED)
+
+
+@app.route("/privacy-policy")
+def privacy():
+    return render_template("privacy.html", contact_email=CONTACT_EMAIL,
+                           last_updated=LEGAL_LAST_UPDATED)
 
 
 # ------------------------------------------------------------------ #
